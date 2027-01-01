@@ -1383,7 +1383,7 @@ Colors={
 }.IconFrame
 L.Parent=J
 elseif string.find(x,"http")and not string.find(x,"roblox.com")then
-local L="WindUI/"..B.."/assets/."..C.."-"..z..".png"
+local L="KamScripts/"..B.."/assets/."..C.."-"..z..".png"
 local M,N=pcall(function()
 task.spawn(function()
 local M=r.Request
@@ -4897,7 +4897,7 @@ end
 
 ad=ag
 ae.Folder=ad.Folder
-ae.Path="WindUI/"..tostring(ae.Folder).."/config/"
+ae.Path="KamScripts/"..tostring(ae.Folder).."/config/"
 
 if not isfolder(ae.Path)then
 makefolder(ae.Path)
@@ -13099,11 +13099,11 @@ aw.Topbar={Height=52,ButtonsType="Default"}
 end
 
 if not ai:IsStudio()and aw.Folder and writefile then
-if not isfolder("WindUI/"..aw.Folder)then
-makefolder("WindUI/"..aw.Folder)
+if not isfolder("KamScripts/"..aw.Folder)then
+makefolder("KamScripts/"..aw.Folder)
 end
-if not isfolder("WindUI/"..aw.Folder.."/assets")then
-makefolder("WindUI/"..aw.Folder.."/assets")
+if not isfolder("KamScripts/"..aw.Folder.."/assets")then
+makefolder("KamScripts/"..aw.Folder.."/assets")
 end
 if not isfolder(aw.Folder)then
 makefolder(aw.Folder)
@@ -15302,7 +15302,7 @@ Scale=aa.UIScale,
 aa.UIScaleObj=ax
 
 aa.ScreenGui=at("ScreenGui",{
-Name="WindUI",
+Name="KamScripts",
 Parent=aw,
 IgnoreGuiInset=true,
 ScreenInsets="None",
@@ -15330,17 +15330,17 @@ Name="ToolTips",
 })
 
 aa.NotificationGui=at("ScreenGui",{
-Name="WindUI/Notifications",
+Name="KamScripts/Notifications",
 Parent=aw,
 IgnoreGuiInset=true,
 })
 aa.DropdownGui=at("ScreenGui",{
-Name="WindUI/Dropdowns",
+Name="KamScripts/Dropdowns",
 Parent=aw,
 IgnoreGuiInset=true,
 })
 aa.TooltipGui=at("ScreenGui",{
-Name="WindUI/Tooltips",
+Name="KamScripts/Tooltips",
 Parent=aw,
 IgnoreGuiInset=true,
 })
@@ -15505,8 +15505,8 @@ function aa.CreateWindow(az,aA)
 local aB=a.load'ae'
 
 if not am:IsStudio()and writefile then
-if not isfolder"WindUI"then
-makefolder"WindUI"
+if not isfolder"KamScripts"then
+makefolder"KamScripts"
 end
 if aA.Folder then
 makefolder(aA.Folder)
